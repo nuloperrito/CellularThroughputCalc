@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>768</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="Calc4gWidget" name="tab4g">
+       <attribute name="title">
+        <string>4G Calculator</string>
+       </attribute>
+      </widget>
+      <widget class="Calc5gWidget" name="tab5g">
+       <attribute name="title">
+        <string>5G Calculator</string>
+       </attribute>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>Calc4gWidget</class>
+   <extends>QWidget</extends>
+   <header>calc4gwidget.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>Calc5gWidget</class>
+   <extends>QWidget</extends>
+   <header>calc5gwidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

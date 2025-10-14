@@ -1,0 +1,161 @@
+/* Global Styles */
+QMainWindow, QWidget {
+    background-color: #1a1a1a;
+    color: #fff;
+    font-family: Helvetica, sans-serif;
+}
+
+/* Tab Widget Styling */
+QTabWidget::pane {
+    border-top: 2px solid #ff7e22;
+    background: #1a1a1a;
+}
+
+QTabBar::tab {
+    background: #1a1a1a;
+    color: #fff;
+    border: 1.5px solid #ff7e22;
+    padding: 8px 15px;
+    margin: 2px 2px 0 0px;
+    font-size: 11pt;
+}
+
+QTabBar::tab:selected {
+    background: #ff7e22;
+    color: #000;
+    font-weight: bold;
+}
+
+QTabBar::tab:!selected:hover {
+    background: #3c3c3c;
+}
+
+/* Labels */
+QLabel {
+    background-color: transparent;
+    font-size: 10pt;
+}
+
+QLabel#totalSpeedLabel { /* Object name from .ui file */
+    font-size: 18pt;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1.5px solid #ff7e22;
+    padding: 5px;
+    font-size: 10pt;
+}
+
+QPushButton:hover {
+    background-color: #3c3c3c;
+}
+
+QPushButton:pressed {
+    background-color: #5c5c5c;
+}
+
+QPushButton[flat="true"] {
+    border: none;
+    border-bottom: 1px solid #fff;
+    text-align: left;
+    padding: 8px;
+    font-size: 11pt;
+}
+
+QPushButton[flat="true"]:hover {
+    background-color: rgba(60, 60, 60, 0.75);
+}
+
+
+/* Input Fields */
+QComboBox, QLineEdit {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1.5px solid #ff7e22;
+    padding: 5px;
+    min-height: 20px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    background-color: #ff7e22;
+    width: 20px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/arrow.png); /* You may need to create a simple down arrow icon */
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #ff7e22;
+    selection-background-color: #ff7e22;
+    selection-color: #000;
+}
+
+
+/* GroupBox */
+QGroupBox {
+    border: 1px solid #888;
+    border-radius: 4px;
+    margin-top: 10px;
+    padding: 10px 5px 5px 5px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 5px;
+}
+
+/* ScrollArea and ScrollBar */
+QScrollArea {
+    border: none;
+}
+
+QScrollBar:vertical {
+    border: 1px solid #ff7e22;
+    background: #1a1a1a;
+    width: 15px;
+    margin: 16px 0 16px 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #ff7e22;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: 1px solid #ff7e22;
+    background: #1a1a1a;
+    height: 15px;
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+QScrollBar::add-line:vertical {
+    top: auto;
+    bottom: 0;
+}
+QScrollBar::sub-line:vertical {
+    bottom: auto;
+    top: 0;
+}
+
+/* Hide up/down arrows for now */
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
+    border: none;
+    width: 3px;
+    height: 3px;
+    background: #1a1a1a;
+}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}

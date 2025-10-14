@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="lteBandData.json">res/lteBandData.json</file>
+        <file alias="lteSsubConf.json">res/lteSsubConf.json</file>
+        <file alias="nrBandData.json">res/nrBandData.json</file>
+        <file alias="nrRbData.json">res/nrRbData.json</file>
+        <file alias="style.qss">res/style.qss</file>
+        <file alias="icon.png">res/icon.png</file>
+    </qresource>
+</RCC>
